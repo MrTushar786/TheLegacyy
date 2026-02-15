@@ -1,0 +1,201 @@
+.status-page {
+    padding-top: 80px;
+    min-height: 100vh;
+}
+
+.status-search {
+    padding: 4rem 0;
+}
+
+.search-card {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2.5rem;
+}
+
+.status-form {
+    display: flex;
+    gap: 1rem;
+}
+
+.input-with-icon {
+    position: relative;
+    flex: 1;
+}
+
+.search-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-muted);
+}
+
+.input-with-icon .glass-input {
+    padding-left: 3rem;
+    width: 100%;
+}
+
+.status-error {
+    max-width: 600px;
+    margin: 1.5rem auto 0;
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    padding: 1rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+}
+
+.results-container {
+    max-width: 800px;
+    margin: 4rem auto 0;
+}
+
+.results-title {
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.bookings-v-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.status-card-small {
+    padding: 2rem;
+    border-radius: 16px;
+    transition: var(--transition-smooth);
+}
+
+.status-card-small:hover {
+    border-color: var(--accent-primary);
+}
+
+.status-header-line {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.s-service {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.s-service h3 {
+    font-size: 1.4rem;
+    margin: 0;
+}
+
+.status-tag {
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.status-tag.pending {
+    background: rgba(245, 158, 11, 0.1);
+    color: #f59e0b;
+}
+
+.status-tag.confirmed {
+    background: rgba(16, 185, 129, 0.1);
+    color: #10b981;
+}
+
+.status-tag.rejected,
+.status-tag.cancelled {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+}
+
+.status-tag.completed {
+    background: rgba(59, 130, 246, 0.1);
+    color: #3b82f6;
+}
+
+.s-details {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    color: var(--text-secondary);
+}
+
+.s-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.status-info-box {
+    background: var(--glass-bg);
+    padding: 1.2rem;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    border: 1px solid var(--glass-border);
+}
+
+.status-icon {
+    flex-shrink: 0;
+}
+
+.status-icon.confirmed {
+    color: #10b981;
+}
+
+.status-icon.pending {
+    color: #f59e0b;
+}
+
+.status-icon.rejected {
+    color: #ef4444;
+}
+
+.status-info-box p {
+    margin: 0;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.spin {
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+    .status-form {
+        flex-direction: column;
+    }
+
+    .s-details {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .status-header-line {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}

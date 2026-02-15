@@ -1,0 +1,197 @@
+.services-page {
+    padding-top: 80px;
+}
+
+.page-header {
+    padding: 6rem 0;
+    text-align: center;
+    background: linear-gradient(rgba(5, 5, 5, 0.8), rgba(5, 5, 5, 0.8)), url('https://images.unsplash.com/photo-1593702288056-7927b442d0fa?auto=format&fit=crop&q=80&w=2000');
+    background-size: cover;
+    background-position: center;
+}
+
+.page-header h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.page-header p {
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.menu-section {
+    padding: var(--section-padding);
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.category-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 2.5rem;
+}
+
+.cat-icon {
+    width: 50px;
+    height: 50px;
+    background: var(--accent-primary);
+    color: var(--bg-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.category-box h2 {
+    font-size: 2rem;
+}
+
+.menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.menu-item-card {
+    padding: 1.5rem;
+    transition: var(--transition-smooth);
+}
+
+.menu-item-card:hover {
+    border-color: var(--accent-primary);
+    transform: translateX(10px);
+}
+
+.item-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.item-main h3 {
+    font-size: 1.25rem;
+}
+
+.item-price {
+    color: var(--accent-primary);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.menu-item-card p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.amenities {
+    padding: var(--section-padding);
+    background: var(--bg-secondary);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.mb-5 {
+    margin-bottom: 3rem;
+}
+
+.amenities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.amenity-card {
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.amenity-card svg {
+    color: var(--accent-primary);
+    width: 35px;
+    height: 35px;
+}
+
+.amenity-card span {
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+.cta-minimal {
+    padding: 8rem 0;
+    text-align: center;
+}
+
+.cta-minimal h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 992px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        padding: 4rem 0;
+    }
+
+    .page-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .page-header p {
+        font-size: 1rem;
+    }
+
+    .category-header {
+        margin-bottom: 1.5rem;
+    }
+
+    .category-box h2 {
+        font-size: 1.6rem;
+    }
+
+    .menu-item-card:hover {
+        transform: none;
+    }
+
+    .amenity-card {
+        padding: 1.5rem;
+    }
+
+    .cta-minimal {
+        padding: 4rem 0;
+    }
+
+    .cta-minimal h2 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .item-main h3 {
+        font-size: 1.1rem;
+    }
+
+    .item-price {
+        font-size: 1rem;
+    }
+}
